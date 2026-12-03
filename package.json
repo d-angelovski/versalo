@@ -1,0 +1,9 @@
+{
+  "name": "versalo",
+  "private": true,
+  "scripts": {
+    "build:scene": "esbuild src/vase.js --bundle --minify --format=esm --target=es2020 --legal-comments=eof --outfile=assets/vase.min.js"
+  },
+  "dependencies": { "three": "0.187.0" },
+  "devDependencies": { "esbuild": "0.28.2" }
+}
